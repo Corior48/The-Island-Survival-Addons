@@ -1,0 +1,20 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "ggg",
+        "gAg",
+        "ggg"
+    ],
+    "key": {
+        "g": {
+            "item": "minecraft:gold_ingot"
+        },
+        "A": {
+            "item": "minecraft:ancient_debris"
+        }
+    },
+    "result": {
+        "item": "minecraft:ancient_debris",
+        "count": 5
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        {
+            "item": "minecraft:raw_copper"
+        }
+    ],
+    "result": {
+        "item": "minecraft:pointed_dripstone",
+        "count": 1
+    }
+}
